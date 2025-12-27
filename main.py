@@ -65,3 +65,7 @@ async def validate_image(file: UploadFile = File(...)):
         "issue_type": issue_type,
         "labels": labels
     }
+if __name__ == "__main__":
+    import uvicorn
+    uvicorn.run(app, host="0.0.0.0", port=8000)
+
