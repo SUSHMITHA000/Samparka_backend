@@ -1,0 +1,76 @@
+# ==============================
+# Python
+# ==============================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# Virtual environments
+venv/
+.env/
+.venv/
+env/
+
+# ==============================
+# FastAPI / Uvicorn
+# ==============================
+*.log
+uvicorn.log
+
+# ==============================
+# TensorFlow / ML
+# ==============================
+# TensorFlow cache and models
+.keras/
+.keras-cache/
+*.h5
+*.ckpt
+*.pb
+saved_model/
+checkpoints/
+
+# Downloaded pretrained weights
+.cache/
+.cache/**
+
+# ==============================
+# Uploaded files (images)
+# ==============================
+uploads/
+*.jpg
+*.jpeg
+*.png
+
+# ==============================
+# OS files
+# ==============================
+.DS_Store
+Thumbs.db
+
+# ==============================
+# IDE / Editor
+# ==============================
+.vscode/
+.idea/
+*.swp
+
+# ==============================
+# Environment & secrets
+# ==============================
+.env
+.env.local
+.env.production
+
+# ==============================
+# Build / Distribution
+# ==============================
+build/
+dist/
+*.egg-info/
+
+# ==============================
+# Jupyter / Experiments
+# ==============================
+.ipynb_checkpoints/
