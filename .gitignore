@@ -74,3 +74,4 @@ dist/
 # Jupyter / Experiments
 # ==============================
 .ipynb_checkpoints/
+.vercel
